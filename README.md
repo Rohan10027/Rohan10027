@@ -8,7 +8,7 @@
 
 - 🌱 I’m currently learning **-Java (Core & Backend Development) - Docker & Kubernetes - AI Agent frameworks and modern automation tools**
 
-- 👨‍💻 All of my projects are available at [https://codolio.com/profile/kLOcV9nG](https://codolio.com/profile/kLOcV9nG)
+- 👨‍💻 All of my activity are tracked at [https://codolio.com/profile/kLOcV9nG](https://codolio.com/profile/kLOcV9nG)
 
 - 💬 Ask me about **I am a working professional with over 1 year of experience. I’m passionate about exploring **AI-related tasks**, **agentic technologies**, and the **latest advancements in the tech ecosystem**.**
 
